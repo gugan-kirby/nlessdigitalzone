@@ -764,8 +764,8 @@ button { font: inherit; cursor: pointer; }
   .form__row { gap: 0; }
   .projects,
   .specialties { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .spec { min-width: 0; padding: 14px 12px; }
-  .spec h3 { overflow-wrap: anywhere; }
+  .spec { min-width: 0; flex-direction: column; align-items: flex-start; gap: 10px; padding: 16px 14px; }
+  .spec h3 { overflow-wrap: break-word; }
   .features { grid-template-columns: 1fr; }
   .feature + .feature { border-left: 0; border-top: 1px solid rgba(255, 255, 255, .12); padding-top: 18px; }
   .clients { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
