@@ -472,6 +472,14 @@ button { font: inherit; cursor: pointer; }
 .plan--featured .checklist li::before { background-color: var(--accent); }
 .plan__badge { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); background: linear-gradient(90deg, var(--accent), var(--brand-lift)); color: #fff; font-size: 12px; font-weight: 600; text-transform: uppercase; padding: 5px 16px; border-radius: 999px; white-space: nowrap; }
 
+.shoot { display: grid; grid-template-columns: 1fr 1.2fr 1.2fr; align-items: center; gap: 10px; margin-top: 30px; padding: 22px 26px; background: #fff; border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); }
+.shoot__lead { display: flex; align-items: center; gap: 16px; }
+.shoot__lead h3 { font-size: 21px; line-height: 1.25; }
+.shoot__item { display: flex; align-items: flex-start; gap: 14px; padding: 4px 20px; border-left: 1px solid var(--line); }
+.shoot__item > svg { flex-shrink: 0; font-size: 30px; color: var(--brand-lift); }
+.shoot__item h4 { font-size: 14.5px; margin-bottom: 4px; }
+.shoot__item p { font-size: 13px; color: var(--muted); }
+
 .addons { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 26px; }
 .addon { display: flex; align-items: center; gap: 18px; padding: 20px 24px; border: 1px dashed #d5cdf3; border-radius: 16px; background: #fff; }
 .addon > svg { font-size: 34px; color: var(--brand-lift); }
@@ -638,6 +646,8 @@ button { font: inherit; cursor: pointer; }
   .plan--featured { transform: none; }
   .plan--featured:hover { transform: translateY(-6px); }
   .plan__desc { min-height: 0; }
+  .shoot { grid-template-columns: 1fr; gap: 18px; }
+  .shoot__item { border-left: 0; border-top: 1px solid var(--line); padding: 16px 0 0; }
   .cta__inner { grid-template-columns: 1fr 1fr; }
   .cta__inner > :nth-child(3)::before { display: none; }
 }
