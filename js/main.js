@@ -78,7 +78,7 @@
   // "Start with <plan>" buttons drop the plan name into the message box.
   $$('[data-plan]').forEach((btn) => btn.addEventListener('click', () => {
     const msg = form.elements.message;
-    if (!msg.value.trim()) msg.value = `I'm interested in the ${btn.dataset.plan} plan.`;
+    if (!msg.value.trim()) msg.value = btn.dataset.msg || `I'm interested in the ${btn.dataset.plan} plan.`;
   }));
 
   const validate = (field) => {
