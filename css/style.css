@@ -358,7 +358,8 @@ button { font: inherit; cursor: pointer; }
 .gbp__btns { display: flex; gap: 3px; margin-top: 2px; }
 .gbp__btns i { flex: 1; text-align: center; font-style: normal; border: 1px solid var(--line); border-radius: 999px; padding: 1px 0; color: #1a73e8; }
 
-/* Dark strip */
+/* Dark strip — "Why choose N'LESS?" */
+.features__title { margin-top: 40px; font-size: clamp(22px, 2.6vw, 30px); text-align: center; }
 .features {
   margin-top: 26px;
   background: linear-gradient(135deg, var(--navy-800), var(--navy-900));
