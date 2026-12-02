@@ -583,6 +583,7 @@ button { font: inherit; cursor: pointer; }
 
 /* ---------- Contact ---------- */
 .contact { display: grid; grid-template-columns: 1.35fr 1fr; gap: 40px; align-items: start; }
+.contact > * { min-width: 0; }
 .contact__intro { color: var(--muted); margin: 18px 0 26px; font-size: 15px; }
 .form { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 28px; box-shadow: var(--shadow); }
 .form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
@@ -591,6 +592,8 @@ button { font: inherit; cursor: pointer; }
 .field input,
 .field select,
 .field textarea {
+  width: 100%;
+  min-width: 0;
   font: inherit;
   font-size: 16px; /* 16px stops iOS Safari zooming on focus */
   padding: 12px 14px;
