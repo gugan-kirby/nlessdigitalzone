@@ -744,6 +744,12 @@ button { font: inherit; cursor: pointer; }
   .contact,
   .rules { grid-template-columns: 1fr; }
   .about__badge { right: 12px; }
+  .socials a { width: 40px; height: 40px; }
+  .cta__contacts li { padding: 0; }
+  .cta__contacts a { display: inline-flex; align-items: center; min-height: 44px; }
+  .plans__web a { padding: 10px 0; }
+  .btn--sm { min-height: 44px; }
+  .spec p { font-size: 12.5px; }
   .web__top { grid-template-columns: 1fr; gap: 36px; }
   .web__devices { min-height: 0; padding-left: 4%; }
 }
