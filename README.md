@@ -6,32 +6,33 @@ Static site: `index.html`, `css/style.css`, `js/main.js`. No build step — open
 Content comes from the main N'LESS site in the parent folder (home, about and
 contact pages), laid out in the dark-purple agency design.
 
-## Before going live — fill in the placeholders
+## Business details (from the N'LESS brochure)
 
-Same placeholders as the main site; search for `[[`:
+| What | Value |
+|---|---|
+| Phone / WhatsApp | +91 75503 96714 (`917550396714` in `wa.me` links and the form's `data-whatsapp`) |
+| Email | nlesspro24@gmail.com |
+| Instagram | [@nlessdigitalzone](https://www.instagram.com/nlessdigitalzone/) |
+| Website | https://nlessdigitalzone.vercel.app (used for the OG image URL) |
+| City | Puducherry |
 
-| Placeholder | Replace with | Example |
+## Packages
+
+| Package | Price | Includes |
 |---|---|---|
-| `[[PHONE]]` | Phone number, display format | `+91 98765 43210` |
-| `[[WHATSAPP]]` | WhatsApp number, **digits only**, with country code | `919876543210` |
-| `[[EMAIL]]` | Email address | `hello@nlessdigital.in` |
-| `[[INSTAGRAM]]` | Full Instagram URL | `https://instagram.com/nlessdigitalzone` |
-| `[[FACEBOOK]]` | Full Facebook URL | `https://facebook.com/nlessdigitalzone` |
-| `[[CITY]]` | City / area | `Coimbatore, Tamil Nadu` |
-| `[[DOMAIN]]` | Live domain, no trailing slash (used for the OG image) | `https://nlessdigital.in` |
+| Starter | ₹7,999/month | 8 reels, 10 posts, graphic design, basic Meta ads, content creation |
+| Business (most popular) | ₹9,999/month | 10 reels, 15 posts, premium graphic design, Meta ads management, content planning, monthly performance report |
+| Premium | ₹13,999/month | 12 reels, 20 posts, premium graphic design, advanced Meta ads management, content planning, monthly performance report, promotional campaigns |
 
-```bash
-cd digital-agency
-replace () { grep -rl "\[\[$1\]\]" . --include='*.html' | xargs sed -i '' "s|\[\[$1\]\]|$2|g"; }
-replace PHONE "+91 98765 43210"   # …and so on for each placeholder
-grep -c "\[\[" index.html          # should print 0
-```
+Every package includes one shoot a month: on location in Pondicherry, or
+client-recorded videos edited by N'LESS for clients outside Pondicherry.
 
-## Left empty on purpose
+## Our Clients
 
-**Results** ("Real doctors. Real numbers.") shows an "Awaiting your content"
-box. Replace the `.awaiting` block in `index.html` with 2–3 real client
-outcomes. Never fabricate testimonials — NMC penalises exactly that.
+Logos live in `assets/img/clients/` (cropped from the brochure): Kleoderma
+Clinic, A.S. Nilam Agencies, Ray Smile, Pro White Dental Care, ADNA Skin &
+Hair Clinic, Holistic Wellness Care Center. Add a new client by dropping a
+`.webp` logo there and adding an `<li class="client">` in `index.html`.
 
 ## Contact form
 
